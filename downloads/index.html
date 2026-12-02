@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FrostedOS Downloads</title>
+  <style>
+    body {
+      background-color: #ffffff;
+      color: #000000;
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Classic GNU / GCC Top Banner */
+    .header-banner {
+      background-color: #336699;
+      color: #ffffff;
+      padding: 16px 24px;
+      border-bottom: 3px solid #1a334d;
+    }
+
+    .header-banner h1 {
+      margin: 0;
+      font-size: 26px;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+    }
+
+    /* Main Table-Style Two-Column Layout */
+    .layout {
+      display: flex;
+      min-height: calc(100vh - 64px);
+    }
+
+    /* Left Navigation Sidebar */
+    .sidebar {
+      width: 210px;
+      background-color: #e8eef5;
+      border-right: 1px solid #b0c4de;
+      padding: 16px;
+      flex-shrink: 0;
+    }
+
+    .sidebar-box {
+      border: 1px solid #336699;
+      background-color: #ffffff;
+      margin-bottom: 16px;
+    }
+
+    .sidebar-title {
+      background-color: #336699;
+      color: #ffffff;
+      font-weight: bold;
+      font-size: 13px;
+      padding: 4px 8px;
+    }
+
+    .sidebar-links {
+      list-style: none;
+      margin: 0;
+      padding: 8px 10px;
+      font-size: 13px;
+    }
+
+    .sidebar-links li {
+      margin-bottom: 6px;
+    }
+
+    .sidebar-links a {
+      color: #003399;
+      text-decoration: underline;
+    }
+
+    .sidebar-links a:hover {
+      color: #cc0000;
+    }
+
+    /* Right Main Content Area */
+    .main-content {
+      flex: 1;
+      padding: 20px 28px;
+      max-width: 780px;
+    }
+
+    .section-header {
+      background-color: #d9e4f0;
+      border-left: 4px solid #336699;
+      padding: 6px 10px;
+      font-size: 18px;
+      font-weight: bold;
+      color: #002244;
+      margin-top: 0;
+      margin-bottom: 16px;
+    }
+
+    .action-list {
+      margin: 16px 0;
+      padding-left: 20px;
+    }
+
+    .action-list li {
+      margin-bottom: 12px;
+    }
+
+    /* Classic HTML Link / Button Look */
+    .gcc-btn {
+      display: inline-block;
+      background-color: #efefef;
+      color: #000000;
+      border: 1px solid #767676;
+      padding: 4px 12px;
+      font-size: 14px;
+      text-decoration: none;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .gcc-btn:hover {
+      background-color: #e0e0e0;
+      border-color: #336699;
+    }
+
+    .footer {
+      margin-top: 40px;
+      padding-top: 10px;
+      border-top: 1px solid #cccccc;
+      font-size: 12px;
+      color: #555555;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Blue Header Bar -->
+  <div class="header-banner">
+    <h1>FrostedOS Downloads</h1>
+  </div>
+
+  <div class="layout">
+    <!-- Left Sidebar (Classic GCC Navigation) -->
+    <div class="sidebar">
+      <div class="sidebar-box">
+        <div class="sidebar-title">Navigation</div>
+        <ul class="sidebar-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/downloads">Download</a></li>
+          <li><a href="/wiki">Wiki</a></li>
+        </ul>
+      </div>
+
+      <div class="sidebar-box">
+        <div class="sidebar-title">Project</div>
+        <ul class="sidebar-links">
+          <li><a href="https://github.com/sovietfrosty/programs">GitHub Repository</a></li>
+          <li><a href="https://github.com">Bug Reports</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Main Content Area -->
+    <div class="main-content">
+      <h2 class="section-header">FrostedOS Downloads</h2>
+
+      <p>Select a release package below to download:</p>
+
+      <ul class="action-list">
+        <li>
+          <a href="https://github.com/sovietfrosty/programs/releases/download/OpenSource-files/FrostedOS.zip" class="gcc-btn">Install Open Source</a>
+        </li>
+        <li>
+          <a href="https://github.com/sovietfrosty/programs/releases/download/OpenSource-files/FrostedOS-alpha.iso" class="gcc-btn">Install ISO</a>
+        </li>
+        <li>
+          <a href="https://github.com/sovietfrosty/programs/releases/download/OpenSource-files/ZeroOS.ISO" class="gcc-btn">Install ZeroOS ISO (Abandoned + broken)</a>
+        </li>
+      </ul>
+
+      <div class="footer">
+        Hosted on Cloudflare Pages &bull; Maintained by sovietfrosty
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
