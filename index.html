@@ -2,10 +2,113 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>LeapTerminal or TTY</title>
+  <title>FrostedOS Homepage</title>
+  <style>
+    body {
+      background-color: #000080;
+      color: #000000;
+      font-family: "Courier New", Courier, monospace;
+      margin: 40px 20px;
+    }
+
+    .window {
+      max-width: 500px;
+      margin: 0 auto;
+      background-color: #c0c0c0;
+      border-top: 2px solid #ffffff;
+      border-left: 2px solid #ffffff;
+      border-right: 2px solid #404040;
+      border-bottom: 2px solid #404040;
+      box-shadow: 4px 4px 0px #000000;
+    }
+
+    .title-bar {
+      background: linear-gradient(90deg, #000080, #1084d0);
+      color: #ffffff;
+      font-weight: bold;
+      padding: 4px 8px;
+      font-family: Tahoma, Arial, sans-serif;
+      font-size: 13px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .title-buttons span {
+      display: inline-block;
+      background: #c0c0c0;
+      color: #000000;
+      border-top: 1px solid #ffffff;
+      border-left: 1px solid #ffffff;
+      border-right: 1px solid #404040;
+      border-bottom: 1px solid #404040;
+      padding: 0 5px;
+      font-size: 11px;
+      margin-left: 2px;
+    }
+
+    .content {
+      padding: 24px;
+      text-align: center;
+    }
+
+    h1 {
+      margin-top: 0;
+      margin-bottom: 24px;
+      font-size: 24px;
+      color: #000080;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .btn {
+      display: block;
+      width: 200px;
+      background-color: #c0c0c0;
+      color: #000000;
+      text-decoration: none;
+      padding: 8px 16px;
+      font-family: Tahoma, Arial, sans-serif;
+      font-size: 14px;
+      font-weight: bold;
+      border-top: 2px solid #ffffff;
+      border-left: 2px solid #ffffff;
+      border-right: 2px solid #404040;
+      border-bottom: 2px solid #404040;
+    }
+
+    .btn:active {
+      border-top: 2px solid #404040;
+      border-left: 2px solid #404040;
+      border-right: 2px solid #ffffff;
+      border-bottom: 2px solid #ffffff;
+    }
+  </style>
 </head>
 <body>
-  <p>404: GitHub: Cannot find webpage "index.html" at https://github.io</p>
+
+  <div class="window">
+    <div class="title-bar">
+      <span>FrostedOS</span>
+      <div class="title-buttons">
+        <span>_</span><span>[]</span><span>X</span>
+      </div>
+    </div>
+
+    <div class="content">
+      <h1>FrostedOS Homepage</h1>
+
+      <div class="btn-group">
+        <a href="https://github.com" class="btn">Download</a>
+        <a href="/wiki" class="btn">Go to wiki</a>
+      </div>
+    </div>
+  </div>
+
 </body>
 </html>
